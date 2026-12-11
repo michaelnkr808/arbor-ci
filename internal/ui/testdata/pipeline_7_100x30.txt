@@ -1,0 +1,30 @@
+ arbor › Pipeline  project 1 of 2: arbor                                                            
+╭──────────────────────────────────────────────────────────────────────────────────────────────────╮
+│ arbor · lead boss · Arbor's steps, from branches and pull requests            GitHub read 2m ago │
+│                                                                                                  │
+│ ╭ working · 3 ───────────────╮    ╭ draft · 1 ────────────────╮    ╭ ready for review · 2 ─────╮ │
+│ │ ●docs-typos                │───▶│ ●#208 palette docs        │───▶│ ·#207 sweep dead panes    │ │
+│ │  worker · 3m               │    │  worker · 15m             │    │  nobody · 12m             │ │
+│ │ ●fix-login-timeout         │    │                           │    │▸○#203 lead rules section  │ │
+│ │  worker · 6m               │    │                           │    │  lead · 2h                │ │
+│ │ ○search-index              │    │                           │    │                           │ │
+│ │  agent · 55m               │    │                           │    │                           │ │
+│ ╰────────────────────────────╯    ╰───────────────────────────╯    ╰───────────────────────────╯ │
+│                                                                                  ┆               │
+│                                                                                  ┆ asks you      │
+│ ╭ needs you · 1 ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄╮                  ┆               │
+│ ┆ ◆#205 diff notes scroll            from ready for review  1h┆◀┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄╯               │
+│ ╰┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄╯                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│                                                                                                  │
+│ ──────────────────────────────────────────────────────────────────────────────────────────────── │
+│ ▸ #203 lead rules section · ready for review: open, not a draft · branch lead-rules, linked to…  │
+│   on it: lead-4 (lead)   last commit 2h ago · GitHub update 2h ago                               │
+│   ↵ goes to lead-4 on the list · o opens #203 in the browser                                     │
+│ ● an agent works  ○ idle  ◆ asks you  · nobody on it  age: since the last commit or GitHub update│
+╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
+ Esc back  j k move  h l block  [ ] project  ↵ agent  o pull request

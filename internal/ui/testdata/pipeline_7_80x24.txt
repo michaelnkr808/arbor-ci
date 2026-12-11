@@ -1,0 +1,24 @@
+ arbor › Pipeline  project 1 of 2: arbor                                        
+╭──────────────────────────────────────────────────────────────────────────────╮
+│ arbor · lead boss · Arbor's steps                         GitHub read 2m ago │
+│                                                                              │
+│ ╭ working · 3 ────────╮    ╭ draft · 1 ──────────╮    ╭ ready for review 2 ╮ │
+│ │ ●docs-typos         │───▶│ ●#208 palette docs  │───▶│ ·#207 sweep dead p…│ │
+│ │  worker · 3m        │    │  worker · 15m       │    │  nobody · 12m      │ │
+│ │ ●fix-login-timeout  │    │                     │    │▸○#203 lead rules s…│ │
+│ │  worker · 6m        │    │                     │    │  lead · 2h         │ │
+│ │ ○search-index       │    │                     │    │                    │ │
+│ │  agent · 55m        │    │                     │    │                    │ │
+│ ╰─────────────────────╯    ╰─────────────────────╯    ╰────────────────────╯ │
+│                                                                  ┆           │
+│                                                                  ┆ asks you  │
+│ ╭ needs you · 1 ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄╮               ┆           │
+│ ┆ ◆#205 diff notes scr… from ready for review  1h┆◀┄┄┄┄┄┄┄┄┄┄┄┄┄┄╯           │
+│ ╰┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄╯                           │
+│                                                                              │
+│ ──────────────────────────────────────────────────────────────────────────── │
+│ ▸ #203 lead rules section · ready for review: open, not a draft · branch…    │
+│   on it: lead-4 (lead) · last commit 2h ago · GitHub update 2h ago           │
+│ ● works ○ idle ◆ asks you · nobody   age: since last commit or GitHub update │
+╰──────────────────────────────────────────────────────────────────────────────╯
+ Esc back  j k move  h l block  [ ] project  ↵ agent  o pull request

@@ -1,0 +1,20 @@
+ arbor › Pipeline  project 1 of 2: arbor          
+╭────────────────────────────────────────────────╮
+│ arbor · lead boss…                             │
+│ ╭ working 3 ╮    ╭ draft · 1 ╮    ╭ ready f… ╮ │
+│ │ ●docs-typ…│───▶│ ●#208 pal…│───▶│ ·#207 sw…│ │
+│ │ ●fix-logi…│    │           │    │▸○#203 le…│ │
+│ │ ○search-i…│    │           │    │          │ │
+│ ╰───────────╯    ╰───────────╯    ╰──────────╯ │
+│                                         ┆      │
+│                                         ┆      │
+│ ╭ needs you · 1 ┄┄┄┄┄┄┄┄┄┄┄┄┄╮          ┆      │
+│ ┆ ◆#205 diff notes scroll  1h┆◀┄┄┄┄┄┄┄┄┄╯      │
+│ ╰┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄╯                 │
+│                                                │
+│ ────────────────────────────────────────────── │
+│ ▸ #203 lead rules section · ready for review…  │
+│   on it: lead-4 (lead) · last commit 2h ago…   │
+│ ● works ○ idle ◆ asks you · nobody   age…      │
+╰────────────────────────────────────────────────╯
+ Esc back  j k move  h l block  [ ] project  ↵ age
